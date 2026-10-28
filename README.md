@@ -2,8 +2,6 @@
 
 ### About me 
 - I love building cool things.
-- Currently learning **Kubernetes** & **gRPC**.
-- Currently building Cadence. 
 - My [Resume.](https://github.com/autistic-avenger/resume-archive/blob/main/RESUMES/RESUME_LATEST.pdf?raw=true)
 
 ### Skills
