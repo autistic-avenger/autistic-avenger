@@ -2,7 +2,7 @@
 
 ### About me 
 - I love building cool things.
-- My [Resume.](https://github.com/autistic-avenger/resume-archive/blob/main/RESUMES/RESUME_LATEST.pdf?raw=true)
+- My [Resume.]([https://github.com/autistic-avenger/resume-archive/blob/main/RESUMES/RESUME_LATEST.pdf?raw=true](https://drive.google.com/file/d/1kWKrRsiM1oxtzZgKuoO4xneABUNxH2bu/view))
 
 ### Skills
 
