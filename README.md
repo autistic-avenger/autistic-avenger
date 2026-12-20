@@ -14,6 +14,7 @@
 - **[Droppa](https://github.com/autistic-avenger/droppa)** P2P file transfer over WebRTC.
 - **[Armoracrypt](https://github.com/autistic-avenger/armoracrypt)**  Go CLI for cloud file/folder encryption.
 - **[Litspots](https://github.com/autistic-avenger/litspots)** Social events hosting/discovery on a map.
+- **[Slopwop](https://github.com/autistic-avenger/slopwop)** Tinder for AI generated ideas.
 - **[Multiplayer Cursor](https://github.com/autistic-avenger/multiplayer-cursor)** Real-time shared cursor tracking for web.
 - **[Email Classifier](https://github.com/autistic-avenger/spamFilter)** A Naive Bayes spam classifier written in Go.
 
