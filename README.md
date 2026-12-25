@@ -2,6 +2,7 @@
 
 ### About me 
 - I love building cool things.
+- Currently exploring CNCF.
 - My <a href="https://drive.google.com/file/d/1kWKrRsiM1oxtzZgKuoO4xneABUNxH2bu/view" target="_blank" rel="noopener noreferrer">Resume.</a>
 
 ### Skills
